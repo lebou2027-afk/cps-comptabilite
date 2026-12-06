@@ -1,4 +1,4 @@
-const CACHE_NAME = "cps-v1";
+const CACHE_NAME = "cps-v2";
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
